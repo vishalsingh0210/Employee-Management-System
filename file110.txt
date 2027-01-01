@@ -1,0 +1,7 @@
+Employee ID:110
+Employee Name     :vishal
+Father's Name     :xyz
+Employee Contact  :1234567890
+Email Information :vv@gmail.com
+Employee position :manager
+Employee Salary   :30000
